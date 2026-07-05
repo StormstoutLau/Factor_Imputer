@@ -28,7 +28,7 @@ Factor Imputer v2.0 针对 A 股市场金融因子数据的特点，提供多种
 ## 目录结构
 
 ```
-Factor_Imputer_v2.0/
+Factor_Imputer/
 ├── .github/workflows/      # CI/CD (GitHub Actions)
 ├── config/                 # 配置管理 (settings.py)
 ├── core/                   # 核心模块

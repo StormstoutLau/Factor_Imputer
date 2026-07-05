@@ -28,7 +28,7 @@ Factor Imputer v2.0 provides multiple Lookahead-Free imputation strategies tailo
 ## Directory Structure
 
 ```
-Factor_Imputer_v2.0/
+Factor_Imputer/
 ├── .github/workflows/      # CI/CD (GitHub Actions)
 ├── config/                 # Configuration management (settings.py)
 ├── core/                   # Core modules
