@@ -1,5 +1,7 @@
 # Factor Imputer v2.0
 
+**中文** | **[English](README_EN.md)**
+
 [![Python](https://img.shields.io/badge/python-3.12%2B-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-39%2F39%20passing-brightgreen)](tests/)

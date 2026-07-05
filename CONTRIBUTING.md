@@ -1,5 +1,7 @@
 # 贡献指南
 
+**中文** | **[English](CONTRIBUTING_EN.md)**
+
 感谢您对 Factor Imputer 项目的关注！
 
 ## 如何贡献
